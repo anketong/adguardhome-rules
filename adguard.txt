@@ -16,6 +16,7 @@
 ||referee.xiaohongshu.com^
 ||apm-native.xiaohongshu.com^
 ||crash.xiaohongshu.com^
+||apm-fe.xiaohongshu.com^
 ! --- 数据埋点统计（建议拦截）---
 ||t2.xiaohongshu.com^
 ||t3.xiaohongshu.com^
@@ -38,6 +39,7 @@
 ||log*.fqnovel.com^
 ||mon*.fqnovel.com^
 ||feedback-c.zijieapi.com^
+||applog.zijieapi.com^
 ! --- 广告分发、渠道推广与AB测试（放心拦截）---
 ||vas.snssdk.com^
 ||ads*.zijieapi.com^
@@ -61,6 +63,11 @@
 ||*pangolin-sdk-toutiao*.com^
 ||*.pglstatp-toutiao.com^
 ||toblog.ctobsnssdk.com^
+! --- 火山引擎补充追踪 ---
+||gator.volces.com^
+||tab.volces.com^
+||mssdk.volces.com^
+||p3-ad-sign.byteimg.com^
 
 ! ==========================================
 ! 4. 腾讯广告联盟 (广点通/优量汇)
@@ -81,6 +88,7 @@
 ||err.taobao.com^
 ||h-adashx.ut.*.com^
 ||adashxgc.ut.taobao.com^
+||adashx.m.taobao.com^
 ||metis-er.ele.me^
 ||loggw-ex.alipay.com^
 ||applog.uc.cn^
@@ -160,6 +168,9 @@
 ||*.getui.com^
 ||*.getui.net^
 ||*.gepush.com^
+! --- 极光推送 SDK ---
+||*.jpush.cn^
+||*.jiguang.cn^
 ! --- 搜狗广告与第三方广告交易所 ---
 ||*.sogaha.cn^
 ||ssp.yg84.com^
@@ -172,6 +183,7 @@
 ||stat.hellotik.app^
 ||firebaselogging-pa.googleapis.com^
 ||open.kuaishouztd.com^
+||galileotelemetry.tencent.com^
 ! --- 其他第三方追踪SDK ---
 ||adwangmai.com^
 ||66mobi.com^
@@ -198,6 +210,10 @@
 ||*.tanx.com^
 ||*.aiclk.com^
 ||s.peplle.cn^
+! --- 360 广告联盟 ---
+||ad.iot.360.cn^
+||p.s.360.cn^
+||sdk.s.360.cn^
 
 ! ==========================================
 ! 13. 阅文系与第三方风控日志
@@ -341,3 +357,21 @@
 ||ugd.gtimg.com^
 ! --- 腾讯灯塔数据追踪 (带前缀的变种) ---
 ||tmfmazu.m.qq.com^
+
+! ==========================================
+! 25. 日志查漏补缺：联通认证、苹果 iAd 及未知追踪
+! ==========================================
+! --- 移动/联通 认证与追踪 ---
+||id6.me^
+||enrichgw.10010.com^
+! --- 苹果 iAd 广告 SDK ---
+||ca.iadsdk.apple.com^
+! --- 其他未知广告/追踪平台 ---
+||sd-gl.xinqiucc.com^
+||daatcewaqyvfc.v1d.pkoplink.com^
+||1304700001-0.m.ctrmi.cn^
+||lf-leads-fe-scm.bytecdn.com^
+||sdkgen.data.tianwenca.com^
+||xyp-n.kuiniuca.com^
+||easytomessage.com^
+||file.daihuo.qq.com^
