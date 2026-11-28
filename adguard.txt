@@ -60,8 +60,8 @@
 ! --- 非核心拉活链路（若发现特定短视频打不开可删）---
 ||klink*.amemv.com^
 ! --- 穿山甲广告SDK与广告统计 ---
-||*pangolin-sdk-toutiao*.com^
-||*.pglstatp-toutiao.com^
+||pangolin-sdk-toutiao*.com^
+||pglstatp-toutiao.com^
 ||toblog.ctobsnssdk.com^
 ! --- 火山引擎补充追踪 ---
 ||gator.volces.com^
@@ -81,7 +81,7 @@
 ! 5. 阿里系 (淘宝/菜鸟/高德)
 ! ==========================================
 ! --- 各类App日志、监控与统计上报 ---
-||*.log.aliyuncs.com^
+||log.aliyuncs.com^
 ||dualstack-logs.amap.com^
 ||gm.mmstat.com^
 ||log.mmstat.com^
@@ -152,7 +152,7 @@
 ||dsp-x.jd.com^
 ||janapi.jd.com^
 ||dg.k.jd.com^
-||*.jddebug.com^
+||jddebug.com^
 ||jra.jd.com^
 ||un.m.jd.com^
 ||dsap.jd.com^
@@ -165,16 +165,16 @@
 ! 12. 第三方广告、追踪与聚合 SDK
 ! ==========================================
 ! --- 个推 SDK (消息推送、拉活) ---
-||*.getui.com^
-||*.getui.net^
-||*.gepush.com^
+||getui.com^
+||getui.net^
+||gepush.com^
 ! --- 极光推送 SDK ---
-||*.jpush.cn^
-||*.jiguang.cn^
+||jpush.cn^
+||jiguang.cn^
 ! --- 搜狗广告与第三方广告交易所 ---
-||*.sogaha.cn^
+||sogaha.cn^
 ||ssp.yg84.com^
-||*.1rtb.net^
+||1rtb.net^
 ! --- 广告聚合平台 AnyThink (TopOn) ---
 ||anythinktech.com^
 ! --- 统计、广告策略与追踪器 ---
@@ -199,7 +199,7 @@
 ||cnlogs.umeng.com^
 ||shuzilm.cn^
 ||uyunad.com^
-||*pangolin-dsp-toutiao*.com^
+||pangolin-dsp-toutiao*.com^
 ||iuni.telecome.cn^
 ||pv.sohu.com^
 ||apmplus.volces.com^
@@ -207,8 +207,8 @@
 ||mazu.m.qq.com^
 ||open-api.zjchjc.cn^
 ! --- 阿里妈妈 Tanx 与 Aiclk 广告追踪 ---
-||*.tanx.com^
-||*.aiclk.com^
+||tanx.com^
+||aiclk.com^
 ||s.peplle.cn^
 ! --- 360 广告联盟 ---
 ||ad.iot.360.cn^
@@ -227,9 +227,9 @@
 ||log-auth.zztfly.com^
 ||devc.zztfly.com^
 ! --- 趣头条系与趣猫广告联盟 ---
-||*.1sapp.com^
-||*.qttunion.com^
-||*.52qumao.com^
+||1sapp.com^
+||qttunion.com^
+||52qumao.com^
 
 ! ==========================================
 ! 14. 字节/火山引擎 补充追踪接口
@@ -278,10 +278,10 @@
 ! --- 腾讯广点通图片与资源 ---
 ||pgdt.gtimg.cn^
 ! --- 腾讯灯塔数据追踪 (Beacon) ---
-||*.beacon.qq.com^
+||beacon.qq.com^
 ! --- 腾讯广告追踪、点击与动态渲染 ---
-||*.l.qq.com^
-||*.tdm.qq.com^
+||l.qq.com^
+||tdm.qq.com^
 ||tangram.e.qq.com^
 ||ads.privacy.qq.com^
 ||sdkreport.e.qq.com^
@@ -295,9 +295,9 @@
 ! 19. 爱奇艺 (iQIYI) 与第三方广告平台
 ! ==========================================
 ! --- 爱奇艺"丘比特"(Cupid) 推荐与广告算法系统 ---
-||*.cupid.iqiyi.com^
+||cupid.iqiyi.com^
 ! --- ReachMax 第三方程序化广告平台 ---
-||*.reachmax.cn^
+||reachmax.cn^
 
 ! ==========================================
 ! 20. 优酷 (Youku) 广告核心与活动推广
@@ -335,7 +335,7 @@
 ! 23. 中国移动 (10086) 及其第三方 SDK
 ! ==========================================
 ! --- 移动 App 内的性能监控 (APM) ---
-||apm.*.10086.cn^
+||apm*.10086.cn^
 ! --- 移动商城数据统计 (MM商城) ---
 ||da.mmarket.com^
 ! --- 第三方分享与数据追踪平台 (MobTech) ---
