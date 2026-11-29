@@ -40,6 +40,7 @@
 ||mon*.fqnovel.com^
 ||feedback-c.zijieapi.com^
 ||applog.zijieapi.com^
+||rtlog*.fqnovel.com^
 ! --- 广告分发、渠道推广与AB测试（放心拦截）---
 ||vas.snssdk.com^
 ||ads*.zijieapi.com^
@@ -240,6 +241,7 @@
 ||gurd.snssdk.com^
 ||klink.volceapplog.com^
 ||tobapplog.volceapplog.com^
+||p3-ad-sign.byteimg.com^
 
 ! ==========================================
 ! 15. 百度与腾讯的其他监控
@@ -375,3 +377,7 @@
 ||xyp-n.kuiniuca.com^
 ||easytomessage.com^
 ||file.daihuo.qq.com^
+||stat.hellotik.app^
+
+! --- Google 广告联盟 (国内版) ---
+||doubleclick-cn.net^
