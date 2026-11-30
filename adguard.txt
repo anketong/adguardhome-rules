@@ -117,3 +117,5 @@
 ||gd-stats.jpush.cn^
 ! 巨量引擎（Ocean Engine）广告转化归因与埋点分析
 ||analytics.oceanengine.com^
+! 12306 客户端广告投放与监播
+||ad.12306.cn^
