@@ -63,3 +63,14 @@
 ! 大众点评上报通道
 ||r.dianping.com^
 ||r1.dianping.com^
+! --- 字节跳动统计/广告归因 ---
+||tnc3-alisc1.zijieapi.com^
+! --- 阿里妈妈 Tanx 广告跟踪 ---
+||df.tanx.com^
+! --- 腾讯移动分析/广告监测 ---
+||mazu.m.qq.com^
+||ins-gzw2jbpv.ias.tencent-cloud.net^
+! --- 第三方应用分析 SDK ---
+||app-analytics-services.com^
+! --- 火山引擎 SDK 数据采集 ---
+||mssdk.volces.com^
