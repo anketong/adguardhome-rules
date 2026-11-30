@@ -74,3 +74,17 @@
 ||app-analytics-services.com^
 ! --- 火山引擎 SDK 数据采集 ---
 ||mssdk.volces.com^
+! Google 广告体系（国内落地域名）
+||pagead2.googlesyndication-cn.com^
+||pagead2.googlesyndication.com^
+||www.googletagservices-cn.com^
+||pubads.g.doubleclick-cn.net^
+||googleads.g.doubleclick-cn.net^
+||odf.app-ads-services.com^
+! 聚合广告 SDK（TopOn / AnyThink）
+||adx-bj.anythinktech.com^
+! 腾讯设备ID跟踪（观察项：如 QQ 安全中心异常可临时关闭）
+||tdid.m.qq.com^
+! 工具站统计上报
+||stat.hellotik.app^
+||tk.statisticslinks.com^
