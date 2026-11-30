@@ -107,3 +107,4 @@
 ||apd-pcdnwxstat.teg.tencent-cloud.net^
 ! RevenueCat 广告归因/订阅分析追踪
 ||api.revenuecat.com^
+||api-production.8-lives-cat.io^
