@@ -122,5 +122,5 @@
 ! 奇异果TV广告相关接口
 ||act.vip.ptqy.gitv.tv^
 ||api.afdback.ptqy.gitv.tv^
-! 巨量引擎（Ocean Engine）广告转化跟踪与归因
+! 巨量引擎（Ocean Engine）广告
 ||analytics.oceanengine.com^
