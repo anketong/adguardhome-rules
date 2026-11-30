@@ -28,7 +28,10 @@
 ||mdap.mpaas.cn-hangzhou.aliyuncs.com^
 ||mpaasapi.mpaas.cn-hangzhou.aliyuncs.com^
 ||report-user-online-event.cn-wulanchabu.log.aliyuncs.com^
+||vas.snssdk.com^
 ||adashx.ut.hzshudian.com^
+||ichannel.snssdk.com^
+||rtlog.zijieapi.com^
 ! --- 京东系 (数据追踪) ---
 ||dg.k.jd.com^
 ||dgstatic.jd.com^
