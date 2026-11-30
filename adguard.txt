@@ -103,3 +103,5 @@
 ||dualstack-logs.amap.com^
 ||pitaya.bytedance.com^
 ||mingfuyun.com^
+! 微信统计/网络质量检测（如遇微信网络异常请优先放行本条）
+||apd-pcdnwxstat.teg.tencent-cloud.net^
