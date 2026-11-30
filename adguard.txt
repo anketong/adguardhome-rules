@@ -113,9 +113,7 @@
 ||api-production.8-lives-cat.io^
 ! 个推（Getui）统计埋点上报（支持自定义事件，含广告点击统计）
 ||getui.com^
-
 ! 极光（JPush）统计上报子域
 ||gd-stats.jpush.cn^
-
 ! 巨量引擎（Ocean Engine）广告转化归因与埋点分析
 ||analytics.oceanengine.com^
