@@ -78,6 +78,7 @@
 ||r1.dianping.com^
 ! --- 字节跳动统计/广告归因 ---
 ||tnc3-alisc1.zijieapi.com^
+||is.snssdk.com^
 ! --- 阿里妈妈 Tanx 广告跟踪 ---
 ||df.tanx.com^
 ! --- 腾讯移动分析/广告监测 ---
@@ -150,3 +151,4 @@
 ||ckmap.mediav.com^
 ! 360联盟广告（360浏览器/安全卫士等推广弹窗）
 ||max.lianmeng.360.cn^
+||orzonera.yingt.fun^
