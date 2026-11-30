@@ -11,6 +11,7 @@
 ! ===================================================
 ! --- 腾讯广告联盟 ---
 ||gdt.qq.com^
+||sdk.e.qq.com^
 ! --- 字节跳动系 (监控/上报/广告点击) ---
 ||apmplus.volces.com^
 ||gator.volces.com^
@@ -102,6 +103,7 @@
 ||tk.statisticslinks.com^
 ! 穿山甲广告 SDK
 ||pglstatp-toutiao.com^
+||log-api.pangolin-sdk-toutiao.com^
 ! 高德日志上报
 ||dualstack-logs.amap.com^
 ||pitaya.bytedance.com^
@@ -132,3 +134,9 @@
 ||api.trakt.tv^
 ! 电视端 SDK 统计上报
 ||otysdktj.tvfuwu.com^
+! NVIDIA GeForce Experience 使用遥测与事件上报
+||events.gfe.nvidia.com^
+! 奇异果TV 广告策略接口（AdGuard Home 社区讨论中被指认为广告地址）
+||policy.video.ptqy.gitv.tv^
+! Adjust 广告归因分析
+||analytics.adjust.com^
