@@ -97,3 +97,7 @@
 ||tk.statisticslinks.com^
 ! 穿山甲广告 SDK
 ||pglstatp-toutiao.com^
+! 高德日志上报
+||dualstack-logs.amap.com^
+||pitaya.bytedance.com^
+||mingfuyun.com^
