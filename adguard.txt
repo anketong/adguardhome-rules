@@ -146,3 +146,6 @@
 ||browser.events.data.msn.cn^
 ! Firebase Analytics 日志上报（遥测/分析）
 ||firebaselogging-pa.googleapis.com^
+||ckmap.mediav.com^
+! 360联盟广告（360浏览器/安全卫士等推广弹窗）
+||max.lianmeng.360.cn^
