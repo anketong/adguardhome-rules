@@ -1,380 +1,52 @@
-! ==========================================
-! 1. 本地 mDNS 广播（局域网防干扰）
-! ==========================================
-0.0.0.0 lb._dns-sd._udp.lan
-0.0.0.0 _dns-sd._udp.lan
-0.0.0.0 _services._dns-sd._udp.lan
-0.0.0.0 _dns-sd._udp.local
-0.0.0.0 _services._dns-sd._udp.local
-
-! ==========================================
-! 2. 小红书 (Xiaohongshu)
-! ==========================================
-! --- 追踪、行为上报、性能监控（强力推荐拦截）---
-||spider-tracker.xiaohongshu.com^
-||edith*.xiaohongshu.com^
-||referee.xiaohongshu.com^
-||apm-native.xiaohongshu.com^
-||crash.xiaohongshu.com^
-||apm-fe.xiaohongshu.com^
-! --- 数据埋点统计（建议拦截）---
-||t2.xiaohongshu.com^
-||t3.xiaohongshu.com^
-! --- 推荐算法引擎（按需：拦截会减少精准推送，若首页不刷新可删）---
-||rec.xiaohongshu.com^
-||backend.gravity-engine.com^
-! --- 商城及带货接口（按需：拦截后看商品页可能卡顿）---
-||mall.xiaohongshu.com^
-
-! ==========================================
-! 3. 字节跳动系 (抖音 / 番茄小说 / 头条)
-! ==========================================
-! --- 日志、监控、崩溃上报（放心拦截）---
-||log*.amemv.com^
-||mon*.amemv.com^
-||pitaya.bytedance.com^
-||polaris*.zijieapi.com^
-||vcs-lf.zijieapi.com^
-||timon.zijieapi.com^
-||log*.fqnovel.com^
-||mon*.fqnovel.com^
-||rtlog*.fqnovel.com^
-||applog.zijieapi.com^
-||feedback-c.zijieapi.com^
-! --- 广告分发、渠道推广与AB测试（放心拦截）---
-||vas.snssdk.com^
-||ads*.zijieapi.com^
-||ichannel.snssdk.com^
-||abtest*.zijieapi.com^
-! --- 用户追踪、拉活、数据同步（放心拦截）---
-||zlink.ugsdk.cn^
-||dig.bdurl.net^
-||d9381e8e-9.sjxydc.com^
-||bsync*.zijieapi.com^
-||ecomuser.snssdk.com^
-||mssdk*.zijieapi.com^
-||ma*.zijieapi.com^
-||saveu*.zijieapi.com^
-! --- 网络配置下发（若发现字节系App频繁断网，可注释掉下面两行）---
-||tnc*.snssdk.com^
-||tnc*.zijieapi.com^
-! --- 非核心拉活链路（若发现特定短视频打不开可删）---
-||klink*.amemv.com^
-! --- 穿山甲广告SDK与广告统计 ---
-||*pangolin-sdk-toutiao*.com^
-||*.pglstatp-toutiao.com^
-||toblog.ctobsnssdk.com^
-! --- 字节广告专用图片与火山引擎追踪 ---
-||p3-ad-sign.byteimg.com^
+! ===================================================
+! 🛑 【第一区】高危隐私 & 恶意追踪（强烈建议拦截）
+! ===================================================
+! 高度可疑的随机字符域名（大概率灰黑产/广告跳转）
+||wmzfylgdsz.com^
+! 数美科技风控（设备指纹追踪）
+! ⚠️ 注意：拦截后极少数App可能会提示“环境异常”无法登录，遇到请先放行
+||fengkongcloud.com^
+! ===================================================
+! 🎯 【第二区】广告联盟 & 大厂行为追踪
+! ===================================================
+! --- 腾讯广告联盟 ---
+||gdt.qq.com^
+! --- 字节跳动系 (监控/上报/广告点击) ---
+||apmplus.volces.com^
 ||gator.volces.com^
 ||tab.volces.com^
-||mssdk.volces.com^
-
-! ==========================================
-! 4. 腾讯广告联盟 (广点通/优量汇)
-! ==========================================
-||gdt.qq.com^
-||ugdtimg.com^
-||tdid.m.qq.com^
-||sdk.e.qq.com^
-
-! ==========================================
-! 5. 阿里系 (淘宝/菜鸟/高德)
-! ==========================================
-! --- 各类App日志、监控与统计上报 ---
-||*.log.aliyuncs.com^
-||dualstack-logs.amap.com^
-||gm.mmstat.com^
-||log.mmstat.com^
-||err.taobao.com^
-||h-adashx.ut.*.com^
-||adashxgc.ut.taobao.com^
+||dig.bdurl.net^
+! --- 阿里/淘宝/UC系 (数据追踪) ---
+||adashbc.ut.taobao.com^
 ||adashx.m.taobao.com^
-||metis-er.ele.me^
-||loggw-ex.alipay.com^
-||applog.uc.cn^
+||h-adashx.ut.taobao.com^
 ||px.ucweb.com^
-! --- 淘宝追踪与推荐素材 ---
-||fourier.taobao.com^
-||qh-material.taobao.com^
-
-! ==========================================
-! 6. 百度系 (百度地图/百度联盟)
-! ==========================================
-! --- 广告联盟、追踪统计、非核心日志 ---
-||afd*.baidu.com^
-||nsclick.baidu.com^
-||als.baidu.com^
-||integralwall.baidu.com^
-||huiduapi.nuomi.com^
-||pn.baidu.com^
-
-! ==========================================
-! 7. 美团 / 大众点评
-! ==========================================
-! --- 核心数据追踪与埋点上报 ---
-||dreport.meituan.net^
-||ddplus.meituan.net^
-||data-sdk-uuid-log.d.meituan.net^
-||s3plus.meituan.net^
-||catdot.dianping.com^
-
-! ==========================================
-! 8. 拼多多 (Pinduoduo)
-! ==========================================
-! --- 性能监控、AB测试与元数据上报 ---
-||apm-a.pinduoduo.com^
-||abtk.pinduoduo.com^
-||meta.pinduoduo.com^
-! --- 联盟接口（按需拦截）---
-||pig.pupuapi.com^
-
-! ==========================================
-! 9. 微信 (WeChat)：监控与遥测上报
-! ==========================================
-! --- 前端JS错误监控 ---
-||badjs.weixinbridge.com^
-! --- 遥测数据上报（减少行为追踪）---
-||wetelemetry.weixin.qq.com^
-
-! ==========================================
-! 10. 知乎 (Zhihu)：埋点统计与监控
-! ==========================================
-||crash*.zhihu.com^
-||zhihu-web-analytics.zhihu.com^
-||datahub.zhihu.com^
-||sugar.zhihu.com^
-||duga.zhihu.com^
-
-! ==========================================
-! 11. 京东系 (广告、追踪与联盟API)
-! ==========================================
-||xlog.jd.com^
-||dsp-x.jd.com^
-||janapi.jd.com^
+||applog.uc.cn^
+! --- 京东系 (数据追踪) ---
 ||dg.k.jd.com^
-||*.jddebug.com^
-||jra.jd.com^
-||un.m.jd.com^
-||dsap.jd.com^
-||blackhole.m.jd.com^
-||mllog.jd.com^
-||perf.m.jd.com^
-||sgm-static.jd.com^
-
-! ==========================================
-! 12. 第三方广告、追踪与聚合 SDK
-! ==========================================
-! --- 个推 SDK (消息推送、拉活) ---
-||*.getui.com^
-||*.getui.net^
-||*.gepush.com^
-! --- 极光推送 SDK ---
-||*.jpush.cn^
-||*.jiguang.cn^
-! --- 搜狗广告与第三方广告交易所 ---
-||*.sogaha.cn^
-||ssp.yg84.com^
-||*.1rtb.net^
-! --- 广告聚合平台 AnyThink (TopOn) ---
-||anythinktech.com^
-! --- 统计、广告策略与追踪器 ---
-||statisticslinks.com^
-||rdt.tfogc.com^
-||stat.hellotik.app^
-||firebaselogging-pa.googleapis.com^
-||open.kuaishouztd.com^
-||galileotelemetry.tencent.com^
-! --- 其他第三方追踪SDK ---
-||adwangmai.com^
-||66mobi.com^
-||advlion.com^
-||mentamob.com^
-||yunxish.com^
-||iggrowth.cn^
-||zhangyuyidong.cn^
-||qchannel*.cn^
-||vlion.cn^
-||ubixioe.com^
-||utoken.umeng.com^
-||cnlogs.umeng.com^
-||shuzilm.cn^
-||uyunad.com^
-||*pangolin-dsp-toutiao*.com^
-||iuni.telecome.cn^
-||pv.sohu.com^
-||apmplus.volces.com^
-||toblog.volceapplog.com^
-||mazu.m.qq.com^
-||open-api.zjchjc.cn^
-! --- 阿里妈妈 Tanx 与 Aiclk 广告追踪 ---
-||*.tanx.com^
-||*.aiclk.com^
-||s.peplle.cn^
-! --- 360 广告联盟 ---
-||ad.iot.360.cn^
-||p.s.360.cn^
-||sdk.s.360.cn^
-! --- Google 广告联盟 (国内版) ---
-||doubleclick-cn.net^
-
-! ==========================================
-! 13. 阅文系与第三方风控日志
-! ==========================================
-! --- 阅文系(起点/QQ阅读等) AB测试与广告 ---
-||abtest.wtzw.com^
-||cgcr.wtzw.com^
-||cdn-new-ad.wtzw.com^
-! --- 特定App的鉴权与追踪日志 ---
-||fdl.zztfly.com^
-||log-auth.zztfly.com^
-||devc.zztfly.com^
-! --- 趣头条系与趣猫广告联盟 ---
-||*.1sapp.com^
-||*.qttunion.com^
-||*.52qumao.com^
-
-! ==========================================
-! 14. 字节/火山引擎 补充追踪接口
-! ==========================================
-||log-klink.zijieapi.com^
-||log.snssdk.com^
-||abtest*.snssdk.com^
-||gurd.snssdk.com^
-||klink.volceapplog.com^
-||tobapplog.volceapplog.com^
-
-! ==========================================
-! 15. 百度与腾讯的其他监控
-! ==========================================
-||mobads*.baidu.com^
-||bugly.qq.com^
-||msg.umengcloud.com^
-||ucc.umeng.com^
-||58iclick.com^
-
-! ==========================================
-! 16. 彩云天气与内置高德/友盟日志
-! ==========================================
-! --- 彩云天气：广告与拉活追踪 ---
-||ad.cyapi.cn^
-||starplucker.cyapi.cn^
-! --- 彩云天气：用户行为数据采集 ---
-||gather.colorfulclouds.net^
-! --- 内置高德地图：非核心日志 ---
-||logs.amap.com^
-! --- 内置友盟统计补充 ---
-||resolve.umeng.com^
-||cnlogs.umengcloud.com^
-
-! ==========================================
-! 17. 优酷与第三方跨端追踪
-! ==========================================
-! --- 优酷广告/数据监控 ---
-||ipm.atm.youku.com^
-! --- 秒针系统（著名的第三方跨设备广告追踪器）---
-||g.cn.miaozhen.com^
-
-! ==========================================
-! 18. 掌上英雄联盟 (掌盟) / 腾讯系补充
-! ==========================================
-! --- 腾讯广点通图片与资源 ---
-||pgdt.gtimg.cn^
-! --- 腾讯灯塔数据追踪 (Beacon) ---
-||*.beacon.qq.com^
-! --- 腾讯广告追踪、点击与动态渲染 ---
-||*.l.qq.com^
-||*.tdm.qq.com^
-||tangram.e.qq.com^
-||ads.privacy.qq.com^
-||sdkreport.e.qq.com^
-! --- 游戏日志、错误监控与设备指纹 ---
-||sentry.qt.qq.com^
-||snowflake.qq.com^
-||k6.tgl.qq.com^
-||cloud.tgpa.qq.com^
-
-! ==========================================
-! 19. 爱奇艺 (iQIYI) 与第三方广告平台
-! ==========================================
-! --- 爱奇艺"丘比特"(Cupid) 推荐与广告算法系统 ---
-||*.cupid.iqiyi.com^
-! --- ReachMax 第三方程序化广告平台 ---
-||*.reachmax.cn^
-
-! ==========================================
-! 20. 优酷 (Youku) 广告核心与活动推广
-! ==========================================
-! --- 优酷核心广告交易、SSP与活动推广 ---
-||adx-core.youku.com^
-||adx-open-service.youku.com^
-||yk-ssp.ad.youku.com^
-||activity.youku.com^
-||t.youku.com^
-
-! ==========================================
-! 21. 第三方广告 API 与 SDK (fancy系、神马系等)
-! ==========================================
-||fancyapi.com^
-||fancysdp.com^
-||ads-sdk-api.innoads.cn^
-||sdk-log.partner.sm.cn^
-||hc-ssp.sm.cn^
-||partner.uc.cn^
-||benefit.jufenba.com^
-||ad-api.adn-plus.com.cn^
-||sdk.beizi.biz^
-||sdktmp.hubcloud.com.cn^
-
-! ==========================================
-! 22. 百度贴吧与快手联盟补充
-! ==========================================
-! --- 快手广告联盟 (嵌入在贴吧信息流中) ---
-||gdfp.gifshow.com^
-! --- 百度大数据日志上报 ---
-||mlog.bigda.com^
-
-! ==========================================
-! 23. 中国移动 (10086) 及其第三方 SDK
-! ==========================================
-! --- 移动 App 内的性能监控 (APM) ---
-||apm.*.10086.cn^
-! --- 移动商城数据统计 (MM商城) ---
-||da.mmarket.com^
-! --- 第三方分享与数据追踪平台 (MobTech) ---
-||api.share.mob.com^
-! --- 极光推送 (移动App内嵌) ---
-||jiguang.coc.10086.cn^
-
-! ==========================================
-! 24. 腾讯视频、优酷与广告追踪补充
-! ==========================================
-! --- 腾讯前端监控、广告分发与AB测试 ---
-||aegis.qq.com^
-||rmonitor.qq.com^
-||rdelivery.qq.com^
-||h.trace.qq.com^
-||config.ab.qq.com^
-! --- 广点通广告素材 CDN 补充 ---
-||adsmind.gdtimg.com^
-||ugd.gtimg.com^
-! --- 腾讯灯塔数据追踪 (带前缀的变种) ---
-||tmfmazu.m.qq.com^
-
-! ==========================================
-! 25. 日志查漏补缺：联通认证、苹果 iAd 及未知追踪
-! ==========================================
-! --- 移动/联通 认证与追踪 ---
-||id6.me^
-||enrichgw.10010.com^
-! --- 苹果 iAd 广告 SDK ---
-||ca.iadsdk.apple.com^
-! --- 其他未知广告/追踪平台 ---
-||sd-gl.xinqiucc.com^
-||daatcewaqyvfc.v1d.pkoplink.com^
-||1304700001-0.m.ctrmi.cn^
-||lf-leads-fe-scm.bytecdn.com^
+||dgstatic.jd.com^
+! ===================================================
+! 📊 【第三区】日志与数据上报（选择性拦截）
+! ===================================================
+! 支付宝数据采集（拦截后不影响核心支付功能，但能减少隐私上报）
+||amdc.alipay.com^
+||loggw.alipaydns.com^
+! 阿里云日志上报
+||client-upload.cn-shanghai.log.aliyuncs.com^
+||impaas-for-client.cn-shanghai.log.aliyuncs.com^
+||dreport.meituan.net^
+||catfront.dianping.com^
+! 拼多多追踪/监控域名
+||apm.pinduoduo.com^
+||abtk.pinduoduo.com^
+||pmmtk.pinduoduo.com^
+! 腾讯系 PCDN 数据上报子域
+||rdt.cfogc.com^
+! 信息收集/跟踪/广告归因
+||spider-tracker.xiaohongshu.com^
 ||sdkgen.data.tianwenca.com^
+||backend.gravity-engine.com^
+||game-data-api.biligame.com^
+! PCDN / 带宽滥用（按用户要求纳入异常）
+||sd-gl.xinqiucc.com^
 ||xyp-n.kuiniuca.com^
-||easytomessage.com^
-||file.daihuo.qq.com^
