@@ -130,3 +130,5 @@
 ||qrstuvwxyzab.com^
 ! Trakt 媒体观看记录追踪
 ||api.trakt.tv^
+! 电视端 SDK 统计上报
+||otysdktj.tvfuwu.com^
