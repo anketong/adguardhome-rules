@@ -22,6 +22,12 @@
 ||h-adashx.ut.taobao.com^
 ||px.ucweb.com^
 ||applog.uc.cn^
+||log.mmstat.com^
+||wgo.mmstat.com^
+||ynuf.aliapp.org^
+||mdap.mpaas.cn-hangzhou.aliyuncs.com^
+||mpaasapi.mpaas.cn-hangzhou.aliyuncs.com^
+||report-user-online-event.cn-wulanchabu.log.aliyuncs.com^
 ! --- 京东系 (数据追踪) ---
 ||dg.k.jd.com^
 ||dgstatic.jd.com^
@@ -88,3 +94,5 @@
 ! 工具站统计上报
 ||stat.hellotik.app^
 ||tk.statisticslinks.com^
+! 穿山甲广告 SDK
+||pglstatp-toutiao.com^
