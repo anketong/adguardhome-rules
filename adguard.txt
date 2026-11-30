@@ -50,3 +50,16 @@
 ! PCDN / 带宽滥用（按用户要求纳入异常）
 ||sd-gl.xinqiucc.com^
 ||xyp-n.kuiniuca.com^
+! 美团数据上报/遥测子域
+||data-leopard1.vip.meituan.com^
+||data-leopardii.bj.vip.meituan.com^
+||data-leopardiii.bj.vip.meituan.com^
+||maplocatesdksnapshot.d.meituan.net^
+||p13.d.meituan.net^
+||p14.d.meituan.net^
+||o3.d.meituan.net^
+||m6.d.meituan.net^
+||p6.d.meituan.net^
+! 大众点评上报通道
+||r.dianping.com^
+||r1.dianping.com^
