@@ -152,3 +152,8 @@
 ! 360联盟广告（360浏览器/安全卫士等推广弹窗）
 ||max.lianmeng.360.cn^
 ||orzonera.yingt.fun^
+||trace.inlong.qq.com^
+||receiver.tdm.qq.com^
+||router.tdm.qq.com^
+||hc.tdm.qq.com^
+||aegis.qq.com^
