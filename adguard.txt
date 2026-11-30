@@ -140,3 +140,9 @@
 ||policy.video.ptqy.gitv.tv^
 ! Adjust 广告归因分析
 ||analytics.adjust.com^
+! Google Funding Choices 广告同意与反拦截检测
+||fundingchoicesmessages.google.com^
+! Microsoft Edge / Windows 诊断遥测数据上报
+||browser.events.data.msn.cn^
+! Firebase Analytics 日志上报（遥测/分析）
+||firebaselogging-pa.googleapis.com^
