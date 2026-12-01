@@ -213,8 +213,6 @@
 ||feedback-c.zijieapi.com^
 ||mssdk3-normal-lf.zijieapi.com^
 ||timon.zijieapi.com^
-||gecko5-lf.zijieapi.com^
-||gecko5-hj.zijieapi.com^
 ||ma.zijieapi.com^
 ||rtlog3-applog-lf.fqnovel.com^
 ||rtlog5-applog-lf.fqnovel.com^
@@ -224,8 +222,6 @@
 ||abtest3-misc-lf.zijieapi.com^
 ||log0-applog-lf.fqnovel.com^
 ||frontier100-toutiao-lf.fqnovel.com^
-||mum.hzchengdun.net^
-||mum.hzchengdun.com^
 ||idfa2.shuzilm.cn^
 ||gromore.pangolin-sdk-toutiao.com^
 ||cnlogs.umengcloud.com^
@@ -233,10 +229,6 @@
 ||et.tanx.com^
 ||ios.bugly.qq.com^
 ||adashxgc.ut.taobao.com^
-||baichuan-sdk.alicdn.com^
 ||dnspod.meituan.httpdns.qcloud.com^
-||httpdns.baidubce.com^
-||resolvers-cn.httpdns.aliyuncs.com^
 ||dnspod.meituan.httpdns.start.qcloud.com^
 ||galileotelemetry.tencent.com^
-||mum.alibabachengdun.com^
