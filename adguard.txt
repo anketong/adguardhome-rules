@@ -3,9 +3,6 @@
 ! ===================================================
 ! 高度可疑的随机字符域名（大概率灰黑产/广告跳转）
 ||wmzfylgdsz.com^
-! 数美科技风控（设备指纹追踪）
-! ⚠️ 注意：拦截后极少数App可能会提示“环境异常”无法登录，遇到请先放行
-||fengkongcloud.com^
 ! ===================================================
 ! 🎯 【第二区】广告联盟 & 大厂行为追踪
 ! ===================================================
@@ -207,14 +204,12 @@
 ||pro.bugly.qq.com^
 ||upc.zztfly.com^
 ||mkt.wtzw.com^
-||checkip.amazonaws.com^
 ||msg.umengcloud.com^
 ||a6-remad.qm989.com^
 ||ulogs.umengcloud.com^
 ||ios.rqd.qq.com^
 ||ir-sdk.dun.163.com^
 ||cfgc.zztfly.com^
-||id6.me^
 ||yumao.puata.info^
 ||ads3-normal-lf.zijieapi.com^
 ||ads5-normal-lf.zijieapi.com^
@@ -250,6 +245,5 @@
 ||resolvers-cn.httpdns.aliyuncs.com^
 ||dnspod.meituan.httpdns.start.qcloud.com^
 ||galileotelemetry.tencent.com^
-||webcast-open.douyin.com^
 ||mum.alibabachengdun.com^
 ||aedns.weixin.qq.com^
