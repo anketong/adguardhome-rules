@@ -109,8 +109,6 @@
 ! 微信统计/网络质量检测（如遇微信网络异常请优先放行本条）
 ||apd-pcdnwxstat.teg.tencent-cloud.net^
 ||badjs.weixinbridge.com^
-! RevenueCat 广告归因/订阅分析追踪
-||api-production.8-lives-cat.io^
 ! 极光（JPush）统计上报子域
 ||gd-stats.jpush.cn^
 ! 巨量引擎（Ocean Engine）广告转化归因与埋点分析
