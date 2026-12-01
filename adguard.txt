@@ -168,7 +168,7 @@
 ||queniurc.com^
 ||ctydoh.cn^
 ! Jx规则
-adashx.ut.cainiao.com
+||adashx.ut.cainiao.com^
 ! 小红书 APM/前端埋点遥测（与已拦截的 apm-native 同属监控体系）
 ||apm-fe.xiaohongshu.com^
 ! 小红书内部测试/功能开关相关子域，Jinx 已拦截
