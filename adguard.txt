@@ -163,3 +163,4 @@
 ||pangolin-dsp-toutiao.com^
 ||queniuyk.com^
 ||mon11-misc-lf.fqnovel.com^
+||queniusy.com^
