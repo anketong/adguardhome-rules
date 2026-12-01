@@ -208,7 +208,6 @@
 ||yumao.puata.info^
 ||ads3-normal-lf.zijieapi.com^
 ||ads5-normal-lf.zijieapi.com^
-||lf-sourcecdn-tos.bytegecko.com^
 ||mon.toutiaocloud.net^
 ||mon.toutiaocloud.com^
 ||feedback-c.zijieapi.com^
@@ -241,4 +240,3 @@
 ||dnspod.meituan.httpdns.start.qcloud.com^
 ||galileotelemetry.tencent.com^
 ||mum.alibabachengdun.com^
-||aedns.weixin.qq.com^
