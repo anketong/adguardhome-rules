@@ -155,3 +155,10 @@
 ||router.tdm.qq.com^
 ||hc.tdm.qq.com^
 ||aegis.qq.com^
+||apd-pcdnwxnat.teg.tencent-cloud.net^
+||queniukw.com^
+||zwtianshangm.com^
+||xdrig.com^
+||apm-native.xiaohongshu.com^
+||pangolin-dsp-toutiao.com^
+||queniuyk.com^
