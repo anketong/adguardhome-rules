@@ -216,7 +216,6 @@
 ||ma.zijieapi.com^
 ||rtlog3-applog-lf.fqnovel.com^
 ||rtlog5-applog-lf.fqnovel.com^
-||mon3-misc-lf.fqnovel.com^
 ||log3-applog-lf.fqnovel.com^
 ||applog.zijieapi.com^
 ||abtest3-misc-lf.zijieapi.com^
