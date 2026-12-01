@@ -110,7 +110,6 @@
 ||apd-pcdnwxstat.teg.tencent-cloud.net^
 ||badjs.weixinbridge.com^
 ! RevenueCat 广告归因/订阅分析追踪
-||api.revenuecat.com^
 ||api-production.8-lives-cat.io^
 ! 极光（JPush）统计上报子域
 ||gd-stats.jpush.cn^
