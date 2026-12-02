@@ -227,8 +227,6 @@
 ||dnspod.meituan.httpdns.qcloud.com^
 ||dnspod.meituan.httpdns.start.qcloud.com^
 ||galileotelemetry.tencent.com^
-! 阿里安全设备指纹（UT体系）
-||alibabachengdun.com^
 ! 高德日志上报主域（已拦其子域，补主域）
 ||logs.amap.com^
 ! 阿里 GoldLog 埋点主域（补 log/wgo 之外的漏网）
