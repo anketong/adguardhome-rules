@@ -231,3 +231,26 @@
 ||dnspod.meituan.httpdns.qcloud.com^
 ||dnspod.meituan.httpdns.start.qcloud.com^
 ||galileotelemetry.tencent.com^
+! 阿里安全设备指纹（UT体系）
+||alibabachengdun.com^
+! 高德日志上报主域（已拦其子域，补主域）
+||logs.amap.com^
+! 阿里 GoldLog 埋点主域（补 log/wgo 之外的漏网）
+||gm.mmstat.com^
+! 字节 Ubix 广告数据端点（补 entry-su1 之外的漏网）
+||ubixioe.com^
+! 字节商业化 SDK 日志上报
+||toblog.ctobsnssdk.com^
+! 苹果遥测收集端点（cl1~cl5 系列）
+||cl3.apple.com^
+! 小红书崩溃上报（补 apm 体系漏网）
+||crash.xiaohongshu.com^
+! 京东远程调试通道（随机子域=设备标识）
+||jddebug.com^
+||sdk.push.mob.com^
+||dutils.com^
+! 大众点评 CAT 埋点上报（补 catfront 漏网）
+||catdot.dianping.com^
+! 美团 Data Leopard 第 4 个变体（leopardi）
+||p5.d.meituan.net^
+||data-leopardi.bj.vip.meituan.com^
