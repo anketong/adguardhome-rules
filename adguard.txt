@@ -166,7 +166,6 @@
 ||otheve.beacon.qq.com^
 ! 美团 HTTPDNS VIP 接口（专门用于绕过 DNS 广告拦截，获取真实 IP）
 ||httpdnsmultiapivip.meituan.com^
-||iadsdk.apple.com^
 ||mtvod.meituan.net^
 ||data-sdk-uuid-log.d.meituan.net^
 ||i.snssdk.com^
