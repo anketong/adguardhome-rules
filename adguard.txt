@@ -155,9 +155,6 @@
 ||pangolin-dsp-toutiao.com^
 ||queniuyk.com^
 ||mon11-misc-lf.fqnovel.com^
-||queniusy.com^
-||queniuum.com^
-||queniurc.com^
 ||ctydoh.cn^
 ! Jx规则
 ||adashx.ut.cainiao.com^
