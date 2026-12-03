@@ -152,7 +152,6 @@
 ||xdrig.com^
 ||apm-native.xiaohongshu.com^
 ||pangolin-dsp-toutiao.com^
-||queniuyk.com^
 ||mon11-misc-lf.fqnovel.com^
 ||ctydoh.cn^
 ! Jx规则
