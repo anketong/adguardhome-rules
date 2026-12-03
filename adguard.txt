@@ -248,3 +248,42 @@
 ! 美团 Data Leopard 第 4 个变体（leopardi）
 ||p5.d.meituan.net^
 ||data-leopardi.bj.vip.meituan.com^
+! 人工核准
+||ad.tencentmusic.com^
+||sdk.1rtb.net^
+||ad.doubleclick.net^
+||ssp.maplehaze.cn^
+||ssp.1rtb.com^
+! 这条规则注意一下
+||2409-8c3c-906-2-0-0-0-53-ad570f60.ldhy.click^
+||2409-8c3c-906-0-1-0-0-14-add8db72.ldhy.click^
+||*.ldhy.click^
+! 人工核准2
+||adx.maplehaze.cn^
+||tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com^   
+||report-online.sh.wxgateway.com^
+||gecko5-lf.zijieapi.com^
+||bsync3-normal-lf.zijieapi.com^
+||report.tencentmusic.com^
+||report-cname.tencentmusic.com^
+||admonitor-feedback.cn-hangzhou.log.aliyuncs.com^
+||bsync3-normal-lf.zijieapi.com.queniuum.com^
+||monitor.music.qq.com^
+||stats.jpush.cn^
+||oth.str.beacon.qq.com^
+||ping.cloud.tencent.com^
+||collector.github.com^
+||gecko.zijieapi.com^
+||log.zhixue.com^
+||apm.xiaojukeji.com^
+||cainiao-app-logs.cn-zhangjiakou.log.aliyuncs.com^
+||nbnetflow-reply-log.cn-wulanchabu.log.aliyuncs.com^
+||log-api.pangolin-sdk-toutiao-b.com^
+||direct.ali-hbzjk.applog-lb-v3.hl.bytelb.net^
+||ping.qcloud.com^
+||gecko5-lf.zijieapi.com.230b2a2545cfa773.queniuck.com^
+||polaris5-normal-lf.zijieapi.com^
+||gecko.zijieapi.com.queniusz.com^
+||admonitor-feedback.cn-hangzhou-c.log.aliyuncs.com^
+||direct.ali-tj.applog-lb-v3.lf.bytelb.net^
+||wpad.lan^
