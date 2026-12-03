@@ -148,7 +148,6 @@
 ||hc.tdm.qq.com^
 ||aegis.qq.com^
 ||apd-pcdnwxnat.teg.tencent-cloud.net^
-||queniukw.com^
 ||zwtianshangm.com^
 ||xdrig.com^
 ||apm-native.xiaohongshu.com^
