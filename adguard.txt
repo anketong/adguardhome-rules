@@ -311,3 +311,8 @@
 ||aetcollector.srv.jjmatch.cn^
 ||platform-stat.hortorgames.com^
 ||platform-apm.hortorgames.com^
+||error.taobao.com^
+||report.im.qcloud.com^
+||s-gm.mmstat.com^
+||acs.m.taobao.com^
+||gaode-acs.m.taobao.com^
