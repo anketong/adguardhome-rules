@@ -316,3 +316,16 @@
 ||s-gm.mmstat.com^
 ||acs.m.taobao.com^
 ||gaode-acs.m.taobao.com^
+! ---------- 消耗网络资源 / 遥测（本批新增）----------
+! NVIDIA LightStep 分布式追踪遥测 | 置信度:高
+||lightstep.kaizen.nvidia.com^
+! NVIDIA GeForce Experience 服务遥测（用 GFE 驱动更新/录屏请留意）| 置信度:中
+||services.gfe.nvidia.com^
+! Azure Application Insights 应用遥测 | 置信度:高
+||chinanorth3-0.in.applicationinsights.azure.cn^
+! Microsoft Edge 遥测/服务 | 置信度:中
+||edge.microsoft.com^
+! Google Firebase 安装遥测 | 置信度:中
+||firebaseinstallations.googleapis.com^
+! Apple 分析遥测(pancake) | 置信度:中
+||pancake.apple.com^
