@@ -253,8 +253,6 @@
 ||ssp.maplehaze.cn^
 ||ssp.1rtb.com^
 ! 这条规则注意一下
-||2409-8c3c-906-2-0-0-0-53-ad570f60.ldhy.click^
-||2409-8c3c-906-0-1-0-0-14-add8db72.ldhy.click^
 ||*.ldhy.click^
 ! 人工核准2
 ||adx.maplehaze.cn^
@@ -317,15 +315,21 @@
 ||acs.m.taobao.com^
 ||gaode-acs.m.taobao.com^
 ! ---------- 消耗网络资源 / 遥测（本批新增）----------
-! NVIDIA LightStep 分布式追踪遥测 | 置信度:高
+! NVIDIA LightStep
 ||lightstep.kaizen.nvidia.com^
-! NVIDIA GeForce Experience 服务遥测（用 GFE 驱动更新/录屏请留意）| 置信度:中
+! NVIDIA GeForce Experience
 ||services.gfe.nvidia.com^
-! Azure Application Insights 应用遥测 | 置信度:高
+! Azure Application Insights
 ||chinanorth3-0.in.applicationinsights.azure.cn^
-! Microsoft Edge 遥测/服务 | 置信度:中
+! Microsoft Edge
 ||edge.microsoft.com^
-! Google Firebase 安装遥测 | 置信度:中
+! Google Firebase
 ||firebaseinstallations.googleapis.com^
-! Apple 分析遥测(pancake) | 置信度:中
 ||pancake.apple.com^
+||live-player-log.zijieapi.com^
+||*-9.sjxydc.com^
+||ulogjs-cd.yfldocker.com^
+||otysdktj.niuaniua.com^
+||itop.qq.com^
+||tyapi.qun7.com^
+||ottdbui-tyapiqun7.yysh.mgtv.com^
