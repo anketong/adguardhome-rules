@@ -333,3 +333,8 @@
 ||itop.qq.com^
 ||tyapi.qun7.com^
 ||ottdbui-tyapiqun7.yysh.mgtv.com^
+||isaas3-normal-lf.ecombdapi.com^
+||config.sdk.kochava.com^
+||trade-acs.m.taobao.com^
+||guide-acs.m.taobao.com^
+||al-log.d.meituan.net^
