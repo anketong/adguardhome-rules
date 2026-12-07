@@ -338,3 +338,14 @@
 ||trade-acs.m.taobao.com^
 ||guide-acs.m.taobao.com^
 ||al-log.d.meituan.net^
+||mssdk.doubao.com^
+||frontier-audio-q-gl2.doubao.com^
+||gecko.doubao.com^
+||log.doubao.com^
+||mon.zijieapi.com^
+||toblog.volceapplog.com^
+||klink.volceapplog.com^
+||sdk-open-phone.getui.com^
+||stat.tpns.sh.tencent.com^
+! NVIDIA GeForce Experience 服务遥测（用 GFE 驱动更新/录屏请留意）|
+||gfe.nvidia.com^
