@@ -359,5 +359,3 @@
 ||shuc-pc-hunt.ksord.com^
 ! ---------- 不确定----------
 ||qingcenter.wps.cn^
-||gate-obt.nqf.qq.com^
-||cdn-resource.nqf.qq.com^
