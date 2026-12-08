@@ -253,7 +253,7 @@
 ||ssp.maplehaze.cn^
 ||ssp.1rtb.com^
 ! 这条规则注意一下
-||*.ldhy.click^
+||ldhy.click^
 ! 人工核准2
 ||adx.maplehaze.cn^
 ||tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com^   
