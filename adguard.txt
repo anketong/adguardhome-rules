@@ -349,3 +349,12 @@
 ||stat.tpns.sh.tencent.com^
 ! NVIDIA GeForce Experience 服务遥测（用 GFE 驱动更新/录屏请留意）|
 ||gfe.nvidia.com^
+||ottdbui-tyapihezijia.yysh.mgtv.com^
+||data.ab.qq.com^
+||rdtxd.mediav.com^
+||max-r.mediav.com^
+||wn.pos.baidu.com^
+||file.daihuo.qq.com^
+! ---------- 不确定----------
+||ee.zimulx.com^
+||qingcenter.wps.cn^
