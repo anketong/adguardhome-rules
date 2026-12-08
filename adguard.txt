@@ -127,7 +127,6 @@
 ! 电视端 SDK 统计上报
 ||otysdktj.tvfuwu.com^
 ! NVIDIA GeForce Experience 使用遥测与事件上报
-||events.gfe.nvidia.com^
 ! 奇异果TV 广告策略接口（AdGuard Home 社区讨论中被指认为广告地址）
 ||policy.video.ptqy.gitv.tv^
 ! Adjust 广告归因分析
@@ -179,7 +178,6 @@
 ||abtest-ch.snssdk.com^
 ||log-klink.zijieapi.com^
 ||log-auth.zztfly.com^
-||entry-su1.ubixioe.com^
 ||mobads.baidu.com^
 ||s.peplle.cn^
 ||api.qttunion.com^
@@ -256,14 +254,13 @@
 ||ldhy.click^
 ! 人工核准2
 ||adx.maplehaze.cn^
-||tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com^   
+||tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com^
 ||report-online.sh.wxgateway.com^
 ||gecko5-lf.zijieapi.com^
 ||bsync3-normal-lf.zijieapi.com^
 ||report.tencentmusic.com^
 ||report-cname.tencentmusic.com^
 ||admonitor-feedback.cn-hangzhou.log.aliyuncs.com^
-||bsync3-normal-lf.zijieapi.com.queniuum.com^
 ||monitor.music.qq.com^
 ||stats.jpush.cn^
 ||oth.str.beacon.qq.com^
@@ -277,9 +274,7 @@
 ||log-api.pangolin-sdk-toutiao-b.com^
 ||direct.ali-hbzjk.applog-lb-v3.hl.bytelb.net^
 ||ping.qcloud.com^
-||gecko5-lf.zijieapi.com.230b2a2545cfa773.queniuck.com^
 ||polaris5-normal-lf.zijieapi.com^
-||gecko.zijieapi.com.queniusz.com^
 ||admonitor-feedback.cn-hangzhou-c.log.aliyuncs.com^
 ||direct.ali-tj.applog-lb-v3.lf.bytelb.net^
 ||wpad.lan^
@@ -318,7 +313,6 @@
 ! NVIDIA LightStep
 ||lightstep.kaizen.nvidia.com^
 ! NVIDIA GeForce Experience
-||services.gfe.nvidia.com^
 ! Azure Application Insights
 ||chinanorth3-0.in.applicationinsights.azure.cn^
 ! Microsoft Edge
@@ -347,7 +341,7 @@
 ||klink.volceapplog.com^
 ||sdk-open-phone.getui.com^
 ||stat.tpns.sh.tencent.com^
-! NVIDIA GeForce Experience 服务遥测（用 GFE 驱动更新/录屏请留意）|
+! NVIDIA GeForce Experience 服务遥测（用 GFE 驱动更新/录屏请留意）
 ||gfe.nvidia.com^
 ||ottdbui-tyapihezijia.yysh.mgtv.com^
 ||data.ab.qq.com^
