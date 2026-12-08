@@ -355,6 +355,16 @@
 ||max-r.mediav.com^
 ||wn.pos.baidu.com^
 ||file.daihuo.qq.com^
+||ios.crashsight.qq.com^
+||lgame.tdm.qq.com^
+||lf-leads-fe-scm.bytecdn.com^
+||v10.events.data.microsoft.com^
+||self.events.data.microsoft.com^
+||mobile.events.data.microsoft.com^
+||sdkconfig.video.qq.com^
+||shuc-pc-hunt.ksord.com^
 ! ---------- 不确定----------
 ||ee.zimulx.com^
 ||qingcenter.wps.cn^
+||gate-obt.nqf.qq.com^
+||cdn-resource.nqf.qq.com^
