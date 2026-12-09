@@ -277,7 +277,6 @@
 ||polaris5-normal-lf.zijieapi.com^
 ||admonitor-feedback.cn-hangzhou-c.log.aliyuncs.com^
 ||direct.ali-tj.applog-lb-v3.lf.bytelb.net^
-||wpad.lan^
 ||ios.perfsight.qq.com^
 ||wetelemetry.weixin.qq.com^
 ||szreport.weixin.qq.com^
