@@ -363,3 +363,13 @@
 ||render.amap.com^
 ||mpsapi.amap.com^
 ||api-access.pangolin-sdk-*.com^
+||optimus-ads.amap.com^
+||adashx.ut.amap.com^
+||mdap.alipay.com^
+||m5.amap.com^
+||m5-x.amap.com^
+||ts.amap.com^
+||fp.amap.com^
+||i.qchannel03.cn^
+||www.qchannel01.cn^
+||id6.me^
