@@ -376,3 +376,8 @@
 ||miaozhen.com^
 ||pkoplink.com^
 ||atoken.m.taobao.com^
+||apd-pcdnwxlogin.teg.tencent-cloud.net^
+||wximg.wxs.qq.com^ 
+||wxsmw.wxs.qq.com^
+||wxa.wxs.qq.com^
+||dns.weixin.qq.com.cn^
