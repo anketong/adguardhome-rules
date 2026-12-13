@@ -402,3 +402,4 @@
 ||ecmb.bdimg.com^
 ||im-x.jd.com^
 ||gridsumdissector.com^
+||open.kuaishouzt.com^
