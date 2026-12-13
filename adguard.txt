@@ -98,7 +98,6 @@
 ||tdid.m.qq.com^
 ! 工具站统计上报
 ||stat.hellotik.app^
-||tk.statisticslinks.com^
 ! 穿山甲广告 SDK
 ||pglstatp-toutiao.com^
 ||log-api.pangolin-sdk-toutiao.com^
@@ -384,7 +383,6 @@
 ! ios百度地图22.0.0
 ||h2tcbox.baidu.com^
 ||als.baidu.com^
-||da.statisticslinks.com^
 ||bj-td-menta-01-callback.advlion.com^
 ||img2.360buyimg.com^
 ||sdk-track.66mobi.com^
@@ -394,7 +392,6 @@
 ||vlion.cn^
 ||zhangyuyidong.cn^
 ||statisticslinks.com^
-||adx-strategy-api-cn.statisticslinks.com^
 ||fancydsp.com^
 ||afdconf.baidu.com^
 ||afd.baidu.com^
@@ -402,6 +399,5 @@
 ||tuisong.baidu.com^
 ||nsclick.baidu.com^
 ||logrcv.yunxish.com^
-||statisticslinks.com^
 ||ecmb.bdimg.com^
 ||im-x.jd.com^
