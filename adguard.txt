@@ -381,3 +381,27 @@
 ||wxsmw.wxs.qq.com^
 ||wxa.wxs.qq.com^
 ||dns.weixin.qq.com.cn^
+! ios百度地图22.0.0
+||h2tcbox.baidu.com^
+||als.baidu.com^
+||da.statisticslinks.com^
+||bj-td-menta-01-callback.advlion.com^
+||img2.360buyimg.com^
+||sdk-track.66mobi.com^
+||sdk.adx.adwangmai.com^
+||adx.adwangmai.com^
+||sdk.zhangyuyidong.cn^
+||vlion.cn^
+||zhangyuyidong.cn^
+||statisticslinks.com^
+||adx-strategy-api-cn.statisticslinks.com^
+||fancydsp.com^
+||afdconf.baidu.com^
+||afd.baidu.com^
+||tracelog-debug.yunxish.com^
+||tuisong.baidu.com^
+||nsclick.baidu.com^
+||logrcv.yunxish.com^
+||statisticslinks.com^
+||ecmb.bdimg.com^
+||im-x.jd.com^
