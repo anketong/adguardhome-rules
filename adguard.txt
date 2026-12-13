@@ -109,7 +109,8 @@
 ||apd-pcdnwxstat.teg.tencent-cloud.net^
 ||badjs.weixinbridge.com^
 ! 极光（JPush）统计上报子域
-||gd-stats.jpush.cn^
+||cnzz.com^
+||jiguang.cn^
 ! 巨量引擎（Ocean Engine）广告转化归因与埋点分析
 ||analytics.oceanengine.com^
 ! 12306 客户端广告投放与监播
@@ -261,7 +262,7 @@
 ||report-cname.tencentmusic.com^
 ||admonitor-feedback.cn-hangzhou.log.aliyuncs.com^
 ||monitor.music.qq.com^
-||stats.jpush.cn^
+||jpush.cn^
 ||oth.str.beacon.qq.com^
 ||ping.cloud.tencent.com^
 ||collector.github.com^
