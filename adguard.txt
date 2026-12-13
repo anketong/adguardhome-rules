@@ -415,3 +415,4 @@
 ||sigmob.cn^
 ||mob.com^
 ||igexin.com^
+||h-adashx.ut.hzshudian.com^
