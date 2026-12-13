@@ -403,3 +403,15 @@
 ||im-x.jd.com^
 ||gridsumdissector.com^
 ||open.kuaishouzt.com^
+! ios中国天气网
+||tdsdk.cpatrk.net^
+||cpatrk.net^
+||open.e.kuaishou.com^
+||getui.net^
+||mobads-logs.baidu.com^
+||getui.com^
+||dc.sigmob.cn^
+||zxid-m.mobileservice.cn^
+||sigmob.cn^
+||mob.com^
+||igexin.com^
