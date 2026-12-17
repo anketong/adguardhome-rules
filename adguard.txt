@@ -18,10 +18,8 @@
 ||lf3-short.ibytedapm.com.w.cdngslb.com^
 ||adashx-zb.ut.hzshudian.com^
 ||new-aaid.umeng.com.gds.alibabadns.com^
-||na61-na610.wagbridge.alsc-prd.tanx.com.gds.alibabadns.com^
-||log-v6.mmstat.com.gds.alibabadns.com^
-||ea119.wagbridge.alsc-prd.tanx.com.gds.alibabadns.com^
-||*-v6.mmstat.com.gds.alibabadns.com^
+||mmstat.com.gds.alibabadns.com^
+||tanx.com.gds.alibabadns.com^
 ||api.bugreport.huorong.cn^
 ||huiduapi.nuomi.com^
 ||pageviewp.icbc.com.cn^
