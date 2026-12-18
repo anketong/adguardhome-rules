@@ -56,7 +56,6 @@
 ||4h8yrzsm.sched.sma.tdnsstic1.cn^
 ||30yqcb8e.sched.d2-dk.tdnsdp1.cn^
 ||datain.rvfdp.com^
-||l7-online-self-max-v6.s.dsa.cdnbuild.net^
 ||apmplus.volces.com.queniusz.com^
 ||log-report.rtc.volcvideo.com.queniusz.com^
 ||sb.scorecardresearch.com^
