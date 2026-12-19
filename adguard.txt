@@ -59,3 +59,13 @@
 ||apmplus.volces.com.queniusz.com^
 ||log-report.rtc.volcvideo.com.queniusz.com^
 ||sb.scorecardresearch.com^
+||baidu-mipdx.cn.miaozhen.com^
+||rtbasia.datahubtrack.com^
+||plx.meituan.com^
+||ads-i10.xhscdn.com^
+||bi-postreport.vip.meituan.com^
+||apm.xiaojukeji.com^
+||ads-i10.xhscdn.com.w.cdngslb.com^
+||catchdata.xiaojukeji.com^
+||abtest.doubao.com^
+||bi-getreport.vip.meituan.com^
