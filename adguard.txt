@@ -47,7 +47,6 @@
 ||bm6yzvm8.sched.ssp-dk.tdnsstic1.cn^
 ||log5-applog-hl.zijieapi.com^
 ||onetrack-pri-c4-c3.alb.xiaomi.com^
-||*.vip.meituan.com^
 ||mon11-misc-hl.zijieapi.com^
 ||datain.gzyxnetwork.com^
 ||4h8yrzsm.sched.sma.tdnsstic1.cn^
