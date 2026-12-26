@@ -53,3 +53,5 @@
 ||ads-i10.xhscdn.com.w.cdngslb.com^
 ||catchdata.xiaojukeji.com^
 ||abtest.doubao.com^
+! 360视频云录像
+||*.xstore.qihu.com.iot.360.cn^
