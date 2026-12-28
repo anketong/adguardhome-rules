@@ -116,5 +116,3 @@
 ||mllog.jd.com.gslb.qianxun.com^
 ! 360视频云录像
 ||*.xstore.qihu.com.iot.360.cn^
-! 疑似抖音投屏
-@@||ndcpp.com^
