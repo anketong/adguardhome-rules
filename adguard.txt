@@ -102,5 +102,17 @@
 ||ads-i10.xhscdn.com.w.cdngslb.com^
 ||catchdata.xiaojukeji.com^
 ||abtest.doubao.com^
+||g.cn.miaozhen.com^
+||sentry-ali.cvtapi.com^
+||analytics.oec365.com^
+||aetcollector.srv.jj.cn^
+||aet-data-collector-105.srv.jj.cn^
+||collect.cctv.cn^
+||fe-monitor.seewo.com^
+||aetcollector.srv.jjmatch.cn^
+||dbidapi.tymcdn.com^
+||perf.m.jd.com.gslb.qianxun.com^
+||anti-sdk-report.m.jd.com.gslb.qianxun.com^
+||mllog.jd.com.gslb.qianxun.com^
 ! 360视频云录像
 ||*.xstore.qihu.com.iot.360.cn^
