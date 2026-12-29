@@ -116,3 +116,6 @@
 ||mllog.jd.com.gslb.qianxun.com^
 ! 360视频云录像
 ||*.xstore.qihu.com.iot.360.cn^
+||log.wechatpay.cn^
+||xlog.jd.com.gslb.qianxun.com^
+||baichuan-sdk.alicdn.com.w.cdngslb.com^
