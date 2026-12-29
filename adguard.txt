@@ -119,3 +119,7 @@
 ||log.wechatpay.cn^
 ||xlog.jd.com.gslb.qianxun.com^
 ||baichuan-sdk.alicdn.com.w.cdngslb.com^
+! 放行的滴滴
+@@||v.didi.cn^$important
+@@||*.xiaojukeji.com^$important
+@@|*.didistatic.com^$important
