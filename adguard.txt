@@ -126,3 +126,4 @@
 ||log.snssdk.com.w.kunlunhuf.com^
 ||log.snssdk.com.queniuyk.com^
 ||alsc-fingerprint.ele.me^
+||trackinghub.starbucks.com.cn^
