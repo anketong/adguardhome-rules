@@ -102,7 +102,6 @@
 ||ads-i10.xhscdn.com.w.cdngslb.com^
 ||catchdata.xiaojukeji.com^
 ||abtest.doubao.com^
-||g.cn.miaozhen.com^
 ||sentry-ali.cvtapi.com^
 ||analytics.oec365.com^
 ||aetcollector.srv.jj.cn^
@@ -127,5 +126,5 @@
 ||log.snssdk.com.queniuyk.com^
 ||alsc-fingerprint.ele.me^
 ||trackinghub.starbucks.com.cn^
-||*.m.cn.miaozhen.com^
+||*.cn.miaozhen.com^
 ||report.meituan.com^
