@@ -127,3 +127,5 @@
 ||log.snssdk.com.queniuyk.com^
 ||alsc-fingerprint.ele.me^
 ||trackinghub.starbucks.com.cn^
+||*.m.cn.miaozhen.com^
+||report.meituan.com^
